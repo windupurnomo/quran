@@ -1,0 +1,63 @@
+.DS_Store
+
+# Xcode
+#
+build/
+DerivedData/
+*.xcuserstate
+
+## Workspace & User Settings
+xcuserdata/
+*.xcscmblueprint
+*.xcuserstate
+
+## User-specific files
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcuserdatad
+
+## Logs
+*.log
+
+## App Packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Swift Package Manager
+.build/
+
+## CocoaPods
+Pods/
+podfile.lock
+*.xcworkspace
+
+## Carthage
+Carthage/Build/
+
+## Accio dependency manager
+Dependencies/
+.accio/
+
+## Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/README.md
+
+## Code Coverage
+*.profdata
+*.coverage
+*.coverage.txt
+
+## Archives
+*.xcarchive
+
+*.xcuserstate
+
+
+## Simulator files
+*.simdevicetype
+*.simruntime

@@ -1,0 +1,302 @@
+[
+  {
+    "number": 1,
+    "name": "الم",
+    "startPage": 1,
+    "endPage": 21,
+    "startSurah": 1,
+    "startVerse": 1,
+    "endSurah": 2,
+    "endVerse": 141
+  },
+  {
+    "number": 2,
+    "name": "سيقول",
+    "startPage": 22,
+    "endPage": 41,
+    "startSurah": 2,
+    "startVerse": 142,
+    "endSurah": 2,
+    "endVerse": 252
+  },
+  {
+    "number": 3,
+    "name": "تلك الرسل",
+    "startPage": 42,
+    "endPage": 61,
+    "startSurah": 2,
+    "startVerse": 253,
+    "endSurah": 3,
+    "endVerse": 92
+  },
+  {
+    "number": 4,
+    "name": "لن تنالوا",
+    "startPage": 62,
+    "endPage": 81,
+    "startSurah": 3,
+    "startVerse": 93,
+    "endSurah": 4,
+    "endVerse": 23
+  },
+  {
+    "number": 5,
+    "name": "والمحصنات",
+    "startPage": 82,
+    "endPage": 101,
+    "startSurah": 4,
+    "startVerse": 24,
+    "endSurah": 4,
+    "endVerse": 147
+  },
+  {
+    "number": 6,
+    "name": "لا يحب الله",
+    "startPage": 102,
+    "endPage": 121,
+    "startSurah": 4,
+    "startVerse": 148,
+    "endSurah": 5,
+    "endVerse": 81
+  },
+  {
+    "number": 7,
+    "name": "وإذا سمعوا",
+    "startPage": 122,
+    "endPage": 141,
+    "startSurah": 5,
+    "startVerse": 82,
+    "endSurah": 6,
+    "endVerse": 110
+  },
+  {
+    "number": 8,
+    "name": "ولو أننا",
+    "startPage": 142,
+    "endPage": 161,
+    "startSurah": 6,
+    "startVerse": 111,
+    "endSurah": 7,
+    "endVerse": 87
+  },
+  {
+    "number": 9,
+    "name": "قال الملأ",
+    "startPage": 162,
+    "endPage": 181,
+    "startSurah": 7,
+    "startVerse": 88,
+    "endSurah": 8,
+    "endVerse": 40
+  },
+  {
+    "number": 10,
+    "name": "واعلموا",
+    "startPage": 182,
+    "endPage": 201,
+    "startSurah": 8,
+    "startVerse": 41,
+    "endSurah": 9,
+    "endVerse": 92
+  },
+  {
+    "number": 11,
+    "name": "يَعْتَذِرُونَ",
+    "startPage": 202,
+    "endPage": 221,
+    "startSurah": 9,
+    "startVerse": 93,
+    "endSurah": 11,
+    "endVerse": 5
+  },
+  {
+    "number": 12,
+    "name": "وَمَا مِن دَآبَّةٍ",
+    "startPage": 222,
+    "endPage": 241,
+    "startSurah": 11,
+    "startVerse": 6,
+    "endSurah": 12,
+    "endVerse": 52
+  },
+  {
+    "number": 13,
+    "name": "وَمَا أُبَرِّئُ",
+    "startPage": 242,
+    "endPage": 261,
+    "startSurah": 12,
+    "startVerse": 53,
+    "endSurah": 14,
+    "endVerse": 52
+  },
+  {
+    "number": 14,
+    "name": "رُّبَمَا",
+    "startPage": 262,
+    "endPage": 281,
+    "startSurah": 15,
+    "startVerse": 1,
+    "endSurah": 16,
+    "endVerse": 128
+  },
+  {
+    "number": 15,
+    "name": "سُبْحَانَ الَّذِي",
+    "startPage": 282,
+    "endPage": 301,
+    "startSurah": 17,
+    "startVerse": 1,
+    "endSurah": 18,
+    "endVerse": 74
+  },
+  {
+    "number": 16,
+    "name": "قَالَ أَلَمْ",
+    "startPage": 302,
+    "endPage": 321,
+    "startSurah": 18,
+    "startVerse": 75,
+    "endSurah": 20,
+    "endVerse": 135
+  },
+  {
+    "number": 17,
+    "name": "اقْتَرَبَ",
+    "startPage": 322,
+    "endPage": 341,
+    "startSurah": 21,
+    "startVerse": 1,
+    "endSurah": 22,
+    "endVerse": 78
+  },
+  {
+    "number": 18,
+    "name": "قَدْ أَفْلَحَ",
+    "startPage": 342,
+    "endPage": 361,
+    "startSurah": 23,
+    "startVerse": 1,
+    "endSurah": 25,
+    "endVerse": 20
+  },
+  {
+    "number": 19,
+    "name": "وَقَالَ الَّذِينَ",
+    "startPage": 362,
+    "endPage": 381,
+    "startSurah": 25,
+    "startVerse": 21,
+    "endSurah": 27,
+    "endVerse": 55
+  },
+  {
+    "number": 20,
+    "name": "أَمَّنْ خَلَقَ",
+    "startPage": 382,
+    "endPage": 401,
+    "startSurah": 27,
+    "startVerse": 56,
+    "endSurah": 29,
+    "endVerse": 45
+  },
+  {
+    "number": 21,
+    "name": "اتْلُ مَا أُوحِيَ",
+    "startPage": 402,
+    "endPage": 421,
+    "startSurah": 29,
+    "startVerse": 46,
+    "endSurah": 33,
+    "endVerse": 30
+  },
+  {
+    "number": 22,
+    "name": "وَمَن يَقْنُتْ",
+    "startPage": 422,
+    "endPage": 441,
+    "startSurah": 33,
+    "startVerse": 31,
+    "endSurah": 36,
+    "endVerse": 27
+  },
+  {
+    "number": 23,
+    "name": "وَمَا لِيَ",
+    "startPage": 442,
+    "endPage": 461,
+    "startSurah": 36,
+    "startVerse": 28,
+    "endSurah": 39,
+    "endVerse": 31
+  },
+  {
+    "number": 24,
+    "name": "فَمَنْ أَظْلَمُ",
+    "startPage": 462,
+    "endPage": 481,
+    "startSurah": 39,
+    "startVerse": 32,
+    "endSurah": 41,
+    "endVerse": 46
+  },
+  {
+    "number": 25,
+    "name": "إِلَيْهِ يُرَدُّ",
+    "startPage": 482,
+    "endPage": 501,
+    "startSurah": 41,
+    "startVerse": 47,
+    "endSurah": 45,
+    "endVerse": 37
+  },
+  {
+    "number": 26,
+    "name": "حَمْ",
+    "startPage": 502,
+    "endPage": 521,
+    "startSurah": 46,
+    "startVerse": 1,
+    "endSurah": 51,
+    "endVerse": 30
+  },
+  {
+    "number": 27,
+    "name": "قَالَ فَمَا خَطْبُكُمْ",
+    "startPage": 522,
+    "endPage": 541,
+    "startSurah": 51,
+    "startVerse": 31,
+    "endSurah": 57,
+    "endVerse": 29
+  },
+  {
+    "number": 28,
+    "name": "قَدْ سَمِعَ",
+    "startPage": 542,
+    "endPage": 561,
+    "startSurah": 58,
+    "startVerse": 1,
+    "endSurah": 66,
+    "endVerse": 12
+  },
+  {
+    "number": 29,
+    "name": "تَبَارَكَ",
+    "startPage": 562,
+    "endPage": 581,
+    "startSurah": 67,
+    "startVerse": 1,
+    "endSurah": 77,
+    "endVerse": 50
+  },
+  {
+    "number": 30,
+    "name": "عَمَّ يَتَسَاءَلُونَ",
+    "startPage": 582,
+    "endPage": 604,
+    "startSurah": 78,
+    "startVerse": 1,
+    "endSurah": 114,
+    "endVerse": 6
+  }
+]
